@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/873ef98a-48e0-445b-b5dc-eb5959ad5b34" width="800" />
+  <img src="[https://github.com/user-attachments/assets/873ef98a-48e0-445b-b5dc-eb5959ad5b34](https://github.com/s8641/RESOURCES/blob/main/Screenshot%202026-12-04%20152752.png)" width="800" />
 </p>
 
 <h1 align="center">💥 Burp Suite Professional v2025 - Automated Installer</h1>
